@@ -113,7 +113,7 @@ Run the preparation and comparison notebooks from `notebooks/`, including foreca
 Launch the dashboard from the repository root:
 
 ```bash
-uv run streamlit run app/app.py
+uv run streamlit run App/app.py
 ```
 
 If needed, install Streamlit with `uv add streamlit`. The dashboard does not retrain models.
