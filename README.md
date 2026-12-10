@@ -86,7 +86,7 @@ Agree acceptable forecast errors and service risks with operations before making
 | `data/clean/weekly_orders.csv` | Prepared series: `week_end`, `order_count` |
 | `data/dashboard/` | Exported forecasts and evaluation results |
 | `notebooks/` | Exploration and model comparison notebooks |
-| `app/app.py` | Two-tab Streamlit dashboard |
+| `App/app.py` | Two-tab Streamlit dashboard |
 | `figures/`, `slides/` | Charts and presentation materials |
 | `pyproject.toml`, `uv.lock` | Dependencies and locked environment |
 
