@@ -1,7 +1,19 @@
+import altair as alt
 import pandas as pd
 import streamlit as st
 
 st.set_page_config(page_title="Olist Order Forecast", layout="wide")
+
+# Increase axis and legend text on all dashboard charts.
+@alt.theme.register("dashboard_fonts", enable=True)
+def dashboard_fonts():
+    return {
+        "config": {
+            "axis": {"labelFontSize": 16, "titleFontSize": 18},
+            "legend": {"labelFontSize": 16, "titleFontSize": 18},
+        }
+    }
+
 
 folder = "data/dashboard/"
 
